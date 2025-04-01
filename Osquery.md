@@ -158,6 +158,8 @@ And here you will find all your osquery logs
 
 
 ***
+## [DEMO VIDEO ](https://drive.google.com/file/d/1U335gOub-S5BODG0GS6WOXZzHvObk67i/view?usp=sharing)
+***
 
 For further learning and deeper insights, consider exploring these resources:
 
