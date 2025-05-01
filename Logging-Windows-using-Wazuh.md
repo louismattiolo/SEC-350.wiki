@@ -23,7 +23,7 @@ MGMT-to-LAN:
 action accept
  description "Active Directory"
  destination {
-     address 172.16.200.11
+     address 172.16.50.4
      port 53,88,135,137-138,389,445,464,636,3268-3269,49152-65535
  }
  protocol tcp_udp
@@ -34,7 +34,12 @@ action accept
  description "Active Directory"
  protocol tcp_udp
  source {
-     address 172.16.200.11
+     address 172.16.50.4
      port 53,88,135,137-138,389,445,464,636,3268-3269,49152-65535
  }
+```
+
+## Install Wazuh on mgmt02
+```
+Invoke-WebRequest -Uri https://packages.wazuh.com/4.x/windows/wazuh-agent-4.7.5-1.msi -OutFile ${env.tmp}\wazuh-agent; msiexec.exe /i ${env.tmp}\wazuh-agent /q WAZUH_MANAGER='172.16.50.4' WAZUH_AGENT_NAME='mgmt02louis' WAZUH_REGISTRATION_SERVER='172.16.50.4’
 ```
